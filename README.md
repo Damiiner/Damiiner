@@ -122,6 +122,6 @@ Third-year software engineering student who learns by building. My main interest
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/amine-khiareddine) · [Email](mailto:aminkhiareddin@gmail.com) · [GitHub](https://github.com/Damiiner)
+[LinkedIn](https://www.linkedin.com/in/amine-khiareddine-a41749417) · [Email](mailto:aminkhiareddin@gmail.com) · [GitHub](https://github.com/Damiiner)
 
 *Open to feedback, technical collaboration, and well-reasoned Linux discussions.*

@@ -2,11 +2,18 @@
 
 **Software Engineering Student** · *Faculty of Sciences of Monastir (FSM)*
 
-Third-year software engineering student who learns by building. I design and ship full-stack systems, connected devices, and machine-learning prototypes with a focus on reliability, clarity, and maintainable code. Currently seeking a **final-year (PFE) internship in 2027** to contribute to real production projects.
+Third-year software engineering student who learns by building. My main interest is IoT and embedded systems: ESP32 devices, sensors, and MQTT telemetry, along with the back-end and machine-learning software around them. I focus on reliability, clarity, and maintainable code. Currently seeking a **final-year (PFE) internship in 2027** in IoT or embedded systems.
 
 ---
 
 ### Tech Stack
+
+#### IoT & Embedded
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![Wokwi](https://img.shields.io/badge/Wokwi-282C34?style=flat-square)
 
 #### Core & Frameworks
 ![Java](https://img.shields.io/badge/Java-3A75B4?style=flat-square&logo=openjdk&logoColor=white)
@@ -36,17 +43,17 @@ Third-year software engineering student who learns by building. I design and shi
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-#### Tools & Hardware
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+#### Tools
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![REST](https://img.shields.io/badge/REST_API-005571?style=flat-square)
-![Wokwi](https://img.shields.io/badge/Wokwi-282C34?style=flat-square)
 ![SOAP](https://img.shields.io/badge/SOAP-007396?style=flat-square)
 ![H2](https://img.shields.io/badge/H2_Database-003B57?style=flat-square)
 
@@ -54,8 +61,14 @@ Third-year software engineering student who learns by building. I design and shi
 
 ### Selected Work
 
-- **UniConnect** · `2026` *(In Progress)*  
+- **UniConnect** · `2026`  
   Native Android app that brings timetables, grades, announcements, and messaging into one place, and connects students, teachers, and administrators across multiple universities through a single shared platform instead of one isolated portal per institution.
+
+- **SEALED** · `2026` *(Group Project)*  
+  Microservices platform that tracks the chain of custody of digital evidence, with SHA-256 integrity checks and a hash-chained ledger.  
+  *Contribution:* SOAP court service, admission flow across SOAP, REST, and gRPC services, unit tests, and CI with GitHub Actions.  
+  *Stack:* Java 17 · Spring Boot · SOAP · REST · gRPC · RabbitMQ · Docker Compose  
+  [Repository](https://github.com/Damiiner/custody-chain)
 
 - **DocuMind AI** · `2026`  
   Local study assistant for your own PDFs. Ask questions and get answers with page-referenced sources, or generate multiple-choice quizzes from a document. Retrieval combines embeddings with cross-encoder re-ranking, questions the documents cannot answer are refused, and every quiz question carries an evidence sentence verified word-for-word against the source. Runs fully offline with Ollama, so no API key is needed and no document leaves the computer. Evaluated on a self-written benchmark (87 % top-6 retrieval, 23 of 27 good answers). Built as a learning project, not a production system.  

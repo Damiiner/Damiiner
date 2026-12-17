@@ -2,7 +2,7 @@
 
 **Software Engineering Student** · *Faculty of Sciences of Monastir (FSM)*
 
-Third-year software engineering student who learns by building. My main interest is IoT and embedded systems: ESP32 devices, sensors, and MQTT telemetry, along with the back-end and machine-learning software around them. I focus on reliability, clarity, and maintainable code. Currently seeking a **final-year (PFE) internship in 2027** in IoT or embedded systems.
+Third-year software engineering student who learns by building. My main interest is IoT and embedded systems: ESP32 devices, sensors, and MQTT telemetry, along with the back-end and machine-learning software around them. I focus on reliability, clarity, and maintainable code.
 
 ---
 
